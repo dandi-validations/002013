@@ -1,0 +1,9 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+run_steps.py addurls-records: UnstreamableAssetsError: 2 assets have no SHA-256 digest or no blob on S3, so they cannot be streamed: ['sub-Monkey-T/sub-Monkey-T_ses-09262024_ecephys.nwb', 'sub-Monkey-P/sub-Monkey-P_ses-08132018_ecephys.nwb']
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
