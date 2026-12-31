@@ -1,0 +1,27 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-31 14:49:18,170 [    INFO] Validating 3 files
+2026-12-31 14:49:24,864 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-31 14:49:25,535 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-31 14:49:26,335 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-31 14:49:29,705 [    INFO] [1/3] sub-Monkey-T/sub-Monkey-T_ses-09262024_ecephys.nwb: OK
+2026-12-31 14:49:42,711 [    INFO] [2/3] sub-Monkey-T/sub-Monkey-T_ses-09132024_ecephys.nwb: OK
+2026-12-31 14:50:07,747 [    INFO] [3/3] sub-Monkey-P/sub-Monkey-P_ses-08132018_ecephys.nwb: OK
+2026-12-31 14:50:08,265 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 3
+By severity:
+  INFO: 3
+By validator:
+  dandi: 3
+By standard:
+  DANDI-LAYOUT: 3
+2026-12-31 14:50:08,266 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.31-14.49.16Z-3680.log
+2026-12-31 14:50:08,976 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.31-14.50.08Z-5236.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
